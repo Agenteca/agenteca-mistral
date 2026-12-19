@@ -1,0 +1,10 @@
+{
+  "name": "agenteca",
+  "tool": "mistral",
+  "skills": "skills",
+  "agentPlugins": true,
+  "mcp": [
+    "mcp.json",
+    "url"
+  ]
+}
